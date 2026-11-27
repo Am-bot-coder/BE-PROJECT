@@ -1,5 +1,5 @@
 
-# 🚑 Criticality Prediction for Organ Transplantation and Disease Diagnosis using ML/DL
+# 🚑 A Multi-Organ Machine Learning Framework for Early Assessment of Treatment Versus Transplant Necessity
 
 This is the official repository for our Final Year B.E. Computer Engineering project titled:
 
