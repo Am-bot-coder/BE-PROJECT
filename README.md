@@ -3,7 +3,8 @@
 
 This is the official repository for our Final Year B.E. Computer Engineering project titled:
 
-> **"Criticality Prediction for Organ Transplantation or Treatment for Lungs, Kidney, Heart, and Liver along with Disease Prediction using Machine Learning and Deep Learning."**
+> **"	
+AMulti-Organ Machine Learning Framework for Early Assessment of Treatment Versus Transplant Necessity"**
 
 ---
 
